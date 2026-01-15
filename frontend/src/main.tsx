@@ -10,6 +10,8 @@ import {Contex} from './context.tsx'
 import{Kids} from "./Kids.tsx"
 import{Gift} from "./Gift.tsx"
 import {Creat} from "./Creats.tsx"
+import {Delete} from "./Delete.tsx"
+import {Gift_Crear} from "./Creat_Gift.tsx"
 
 
 const router = createBrowserRouter([
@@ -21,6 +23,8 @@ const router = createBrowserRouter([
       {path:"/kids", Component:Kids},
       {path:"/gift",Component:Gift},
       {path:"/kids-to-gift",Component:Creat},
+      {path:"/delete",Component:Delete},
+      {path:"/create-gift", Component:Gift_Crear},
      ]
   }
 ]);

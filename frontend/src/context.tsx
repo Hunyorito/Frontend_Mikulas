@@ -21,7 +21,8 @@ export interface Gift{
     Delet_Gift:async (id:number)=>[],
     CreatGift: async ()=>[{id:0, name:"",material:"nothing",weight:0}],
     // eslint-disable-next-line @typescript-eslint/no-unused-vars
-    Kids_to_Gift :async(kidId:number, giftId:number)=>[{}]
+    Kids_to_Gift :async(kidId:number, giftId:number)=>{},
+    RemoveGift:async(kidId:number, giftId:number)=>{}
 
  }
  export const Con=createContext(defaultgf)

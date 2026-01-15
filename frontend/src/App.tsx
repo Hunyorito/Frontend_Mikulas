@@ -1,10 +1,10 @@
-import { useState } from 'react'
+
 
 import './App.css'
 import { NavLink,Outlet } from 'react-router-dom'
 
 function App() {
-  //const [count, setCount] = useState(0)
+ 
 
   return (
     <>
@@ -20,16 +20,16 @@ function App() {
           <NavLink className="nav-link" to='/kids'>Gyerekek</NavLink>
         </li>
         <li className="nav-item">
-          <NavLink className="nav-link" to='/gifts'>Ajándékok</NavLink>
+          <NavLink className="nav-link" to='/gift'>Ajándékok</NavLink>
         </li>
         <li className="nav-item">
-          <NavLink className="nav-link" to='/creategift'>Ajándék létrehozása</NavLink>
+          <NavLink className="nav-link" to='/create-gift'>Ajándék létrehozása</NavLink>
         </li>
         <li className="nav-item">
-          <NavLink className="nav-link" to='/gifttokid'>Ajándék kiválasztása gyereknek</NavLink>
+          <NavLink className="nav-link" to='/kids-to-gift'>Ajándék kiválasztása gyereknek</NavLink>
         </li>
         <li className="nav-item">
-          <NavLink className="nav-link" to='/giftdeletefromkid'>Ajándék törlése a gyerektől</NavLink>
+          <NavLink className="nav-link" to='/delete'>Ajándék törlése a gyerektől</NavLink>
         </li>
       </ul>
     </div>
